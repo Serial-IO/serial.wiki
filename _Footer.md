@@ -1,1 +1,1 @@
-[↑ Back to top](##) | [Home](#home)
+[↑ Back to top](##) • [Home](#home)
